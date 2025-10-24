@@ -1,0 +1,18 @@
+# 자동으로 줄바꿈 정규화
+* text=auto
+
+# Python 파일은 LF 사용
+*.py text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# 바이너리 파일
+*.pkl binary
+*.csv binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
